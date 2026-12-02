@@ -1,0 +1,48 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<lab-path>/ANTIGRAVITY_AC2_1_FonollosaPruningSoundness.lean
+elan_home=<lab-path>/elan436
+toolchain=<lab-path>/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<lab-path>/lean
+started=2026-12-02T14:46:01-08:00
+print_axioms_in_file=yes
+<lab-path>/ANTIGRAVITY_AC2_1_FonollosaPruningSoundness.lean:187:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+<lab-path>/ANTIGRAVITY_AC2_1_FonollosaPruningSoundness.lean:272:17: warning: This simp argument is unused:
+  Multiset.count_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [M]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<lab-path>/ANTIGRAVITY_AC2_1_FonollosaPruningSoundness.lean:355:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'AntigravityAC21Fonollosa.fonollosa_affine_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21Fonollosa.fonollosa_zero_b2_insertion_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21Fonollosa.fonollosa_prime_coset_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21Fonollosa.fonollosa_two_prime_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21Fonollosa.fonollosa_affine_forbidden_residue_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=5
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=9 
+export_decls=AntigravityAC21Fonollosa.fonollosa_affine_forbidden_residue_soundness AntigravityAC21Fonollosa.fonollosa_affine_invariance AntigravityAC21Fonollosa.fonollosa_prime_coset_descent AntigravityAC21Fonollosa.fonollosa_two_prime_collapse AntigravityAC21Fonollosa.fonollosa_zero_b2_insertion_equiv AntigravityAC21Fonollosa.mulPLift AntigravityAC21Fonollosa.ReachableSum AntigravityAC21Fonollosa.ValidFonSet 
+export_decls_requested=8
+olean_rc=0 export_rc=0 export_bytes=16676983
+nanoda_checked_decls=4221
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-02T14:46:15-08:00

@@ -1,0 +1,62 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean
+elan_home=<lab-path>/elan436
+toolchain=<lab-path>/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<lab-path>/lean
+started=2026-12-02T14:46:01-08:00
+print_axioms_in_file=yes
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:101:0: warning: automatically included section variable(s) unused in theorem `AntigravityAC21BB.bb_css_orthogonality`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:124:0: warning: automatically included section variable(s) unused in theorem `AntigravityAC21BB.bb_sigma_involutive`:
+  [Fintype G]
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:129:0: warning: automatically included section variable(s) unused in theorem `AntigravityAC21BB.bb_sigma_weight_preserving`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:148:0: warning: automatically included section variable(s) unused in theorem `AntigravityAC21BB.bbHX_sigma`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:156:32: warning: This simp argument is unused:
+  neg_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Equiv.neg_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+<lab-path>/ANTIGRAVITY_AC2_1_BBCode_DX_Eq_DZ.lean:174:0: warning: automatically included section variable(s) unused in theorem `AntigravityAC21BB.bb_sigma_intertwines_rowspace`:
+  [DecidableEq G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'AntigravityAC21BB.bb_css_orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21BB.bb_sigma_weight_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21BB.bb_sigma_equiv_logicals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AntigravityAC21BB.bb_code_dX_eq_dZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=1 
+export_decls=AntigravityAC21BB.bb_code_dX_eq_dZ AntigravityAC21BB.bb_css_orthogonality AntigravityAC21BB.bbDistX AntigravityAC21BB.bbDistZ AntigravityAC21BB.bbHX AntigravityAC21BB.bbHXRow AntigravityAC21BB.bbHX_sigma AntigravityAC21BB.bbHZ AntigravityAC21BB.bbHZRow AntigravityAC21BB.bbInRowspaceHX AntigravityAC21BB.bbInRowspaceHZ AntigravityAC21BB.bbSigma AntigravityAC21BB.bb_sigma_equiv_logicals AntigravityAC21BB.bb_sigma_intertwines_ker AntigravityAC21BB.bb_sigma_intertwines_rowspace AntigravityAC21BB.bb_sigma_involutive AntigravityAC21BB.bb_sigma_weight_preserving AntigravityAC21BB.BBVec AntigravityAC21BB.bbWeight AntigravityAC21BB.IsNontrivialXLogical AntigravityAC21BB.IsNontrivialZLogical 
+export_decls_requested=21
+olean_rc=0 export_rc=0 export_bytes=19297920
+nanoda_checked_decls=4797
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-02T14:46:13-08:00
